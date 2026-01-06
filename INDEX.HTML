@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mock Test Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            min-height: 100vh;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 15px 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            color: #1a73e8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            color: #ffffff;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            color: #1a73e8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .card a {
+            text-decoration: none;
+            display: inline-block;
+            padding: 10px 18px;
+            background: #1a73e8;
+            color: #ffffff;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .card a:hover {
+            background: #0f5bd8;
+        }
+
+        footer {
+            background: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mock Test Portal</h1>
+</header>
+
+<section class="hero">
+    <h2>Test Your Skills. Improve Your Knowledge.</h2>
+    <p>
+        Practice mock tests for HTML, CSS, JavaScript, Python, and SQL.
+        Improve your coding concepts with instant results.
+    </p>
+</section>
+
+<section class="container">
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML Basics</h3>
+            <p>Test your understanding of HTML tags and structure.</p>
+            <a href="html_test.html">Start Test</a>
+        </div>
+
+        <div class="card">
+            <h3>CSS Styling</h3>
+            <p>Practice CSS properties, selectors, and layouts.</p>
+            <a href="css_test.html">Start Test</a>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Check your JavaScript fundamentals and logic.</p>
+            <a href="javascript_test.html">Start Test</a>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Mock test on Python basics to intermediate level.</p>
+            <a href="python_test.html">Start Test</a>
+        </div>
+
+        <div class="card">
+            <h3>NCERT BOOKS</h3>
+            <p>Evaluate your database and SQL query knowledge.</p>
+            <a href="NCERT_TEST.HTML">Start Test</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Mock Test Website | Designed for Students
+</footer>
+
+</body>
+</html>
